@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "SMBJ16A") (type "KiCad") (uri "${KIPRJMOD}/Library/SMBJ16A.kicad_sym") (options "") (descr ""))
+	(lib (name "AO4407A") (type "KiCad") (uri "${KIPRJMOD}/Library/AO4407A.kicad_sym") (options "") (descr ""))
+	(lib (name "25TLV470M10X10.5") (type "KiCad") (uri "${KIPRJMOD}/Library/25TLV470M10X10.5.kicad_sym") (options "") (descr ""))
+	(lib (name "AP2114H-3.3TRG1") (type "KiCad") (uri "${KIPRJMOD}/Library/AP2114H-3.3TRG1.kicad_sym") (options "") (descr ""))
+	(lib (name "XL-2020RGBC-WS2812B") (type "KiCad") (uri "${KIPRJMOD}/Library/XL-2020RGBC-WS2812B.kicad_sym") (options "") (descr ""))
+	(lib (name "DRV8874PWPR") (type "KiCad") (uri "${KIPRJMOD}/Library/DRV8874PWPR.kicad_sym") (options "") (descr ""))
+	(lib (name "SN74LVC14APWR") (type "KiCad") (uri "${KIPRJMOD}/Library/SN74LVC14APWR.kicad_sym") (options "") (descr ""))
+)

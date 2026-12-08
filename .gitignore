@@ -1,0 +1,35 @@
+# ---------- KiCad: archivos temporales y locales ----------
+*-backups/
+_autosave-*
+*.lck
+*.bak
+*.bck
+*.kicad_prl
+fp-info-cache
+\#auto_saved_files#
+.history/
+
+# ---------- Salidas generadas (van como adjunto en GitHub Releases) ----------
+Out/
+Production/
+BOM/
+3D/
+*.zip
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*-bom.csv
+*-ibom.html
+
+# ---------- Documentación de trabajo (no se publica) ----------
+Project Documents/
+*.docx
+*.doc
+*.xlsx
+
+# ---------- Sistema operativo y editores ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/

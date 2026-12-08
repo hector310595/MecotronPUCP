@@ -1,0 +1,194 @@
+(footprint "LED_XL-2020RGBC-WS2812B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 1.675 -2.135 0)
+		(layer "F.SilkS")
+		(uuid "abf6b555-4c5f-4232-9b49-9560db872a3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_XL-2020RGBC-WS2812B"
+		(at 13.105 2.115 0)
+		(layer "F.Fab")
+		(uuid "54bc70dd-abdc-46f1-bf7c-714e5fb63cd0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9b97a8ac-cc47-4f28-9a4c-f43b2317f376")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0edea2b5-ead1-48d5-84b3-fbab8e06798f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -1.75 -0.65)
+		(end -1.65 -0.65)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "55678309-9ee7-4f9d-a8cc-86e407430f58")
+	)
+	(fp_line
+		(start -1.35 -1.25)
+		(end -1.35 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "6ba7f1e0-0f9c-420d-94aa-7bf553e4fcde")
+	)
+	(fp_line
+		(start -1.35 1.25)
+		(end 1.35 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "564cac12-e5bc-4773-8a66-6c5e144e0e42")
+	)
+	(fp_line
+		(start 1.35 -1.25)
+		(end -1.35 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "95452139-d5a2-4737-8825-0a9c1ba57add")
+	)
+	(fp_line
+		(start 1.35 1.25)
+		(end 1.35 -1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "ffd703ac-297e-45d0-845b-50fa595106d3")
+	)
+	(fp_line
+		(start -1 -1)
+		(end -1 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d1926fbd-d56c-4efd-9ed2-fea929d3cf2d")
+	)
+	(fp_line
+		(start -1 1)
+		(end 1 1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58404160-0583-4bae-9ce0-b0a6733b59cf")
+	)
+	(fp_line
+		(start 1 -1)
+		(end -1 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "72ffea56-58d7-468d-99dc-c0ba1b1e7341")
+	)
+	(fp_line
+		(start 1 1)
+		(end 1 -1)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6bcdb5c6-cebc-4230-a5f5-8d628cbd0ad3")
+	)
+	(fp_circle
+		(center -1.75 -0.65)
+		(end -1.65 -0.65)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "091dda13-f16a-4fa4-bcf8-936d027d8642")
+	)
+	(pad "1" smd rect
+		(at -0.675 -0.65)
+		(size 0.85 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "26b8eb52-1377-4d6e-a623-0d25d73975b2")
+	)
+	(pad "2" smd rect
+		(at -0.675 0.65)
+		(size 0.85 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "8848ad34-10fc-423c-9e3a-720c855e167e")
+	)
+	(pad "3" smd rect
+		(at 0.675 0.65)
+		(size 0.85 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "8c2a882d-f826-4574-859d-7e28b02f584e")
+	)
+	(pad "4" smd rect
+		(at 0.675 -0.65)
+		(size 0.85 0.65)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "24f48687-c848-49b8-b1e4-f388fcccdf89")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Library/XL-2020RGBC.pretty/XL-2020RGBC-WS2812B.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,295 @@
+(footprint "CP_Elec_8x10.5_Rubycon_THV"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Rubycon THV SMD aluminium electrolytic, D8 x L10.5 mm (e.g. 25THV220M8X10.5, LCSC C477450). Land from the THV datasheet: plate 8.3 x 8.3, terminal C 2.9, gap P 3.1, W1 0.8-1.1")
+	(tags "capacitor electrolytic Rubycon THV 8x10.5 polarized")
+	(property "Reference" "REF**"
+		(at 0 -5.25 0)
+		(layer "F.SilkS")
+		(uuid "75793d65-0332-4dd2-bdb7-b7769b77cdb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_Elec_8x10.5_Rubycon_THV"
+		(at 0 5.25 0)
+		(layer "F.Fab")
+		(uuid "1f2dcfe4-9b8f-4829-99fe-b9663549e327")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.rubycon.co.jp/wp-content/uploads/catalog-aluminum/THV.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef5eaf5d-9f1e-4ab2-9be4-30ec75d8cd51")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Rubycon THV 8x10.5 SMD electrolytic capacitor"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96034a47-701f-4eb0-862b-48d85f814615")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.6 -2.4)
+		(end -4.6 -2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bdcf4067-2d33-4a07-b1ad-2053ea98f47f")
+	)
+	(fp_line
+		(start -5.1 -2.9)
+		(end -5.1 -1.9)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bf279def-a1f8-40f7-ae5a-b954c0fd6442")
+	)
+	(fp_line
+		(start -4.26 -2.714)
+		(end -2.714 -4.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ce81975-515b-4cd0-8157-1ef2b42212da")
+	)
+	(fp_line
+		(start -4.26 -1.26)
+		(end -4.26 -2.714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "4a1e41d7-afdb-4441-a121-6e34be72fdfc")
+	)
+	(fp_line
+		(start -4.26 2.714)
+		(end -4.26 1.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8c9c38db-a764-4153-a080-97a07ffa45ba")
+	)
+	(fp_line
+		(start -2.714 -4.26)
+		(end 4.26 -4.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "623d7807-84d0-475c-a732-c833917965a8")
+	)
+	(fp_line
+		(start -2.714 4.26)
+		(end -4.26 2.714)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "cfa7a096-4b9d-4ee6-8fff-f7ce09e77c3e")
+	)
+	(fp_line
+		(start 4.26 -4.26)
+		(end 4.26 -1.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9c93b6d5-20ed-4304-b303-cb0b2ce9161b")
+	)
+	(fp_line
+		(start 4.26 1.26)
+		(end 4.26 4.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "baaffd62-8051-40eb-8ec2-964a61f426aa")
+	)
+	(fp_line
+		(start 4.26 4.26)
+		(end -2.714 4.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "30b20d3a-7239-4129-8ad9-1ebe2150d8f9")
+	)
+	(fp_rect
+		(start -5.65 -4.5)
+		(end 5.65 4.5)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "bc872672-5921-4dc4-9dad-8386ab8254c7")
+	)
+	(fp_line
+		(start -4.15 -2.65)
+		(end -2.65 -4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0fe28550-362c-43a0-9b73-ad128c028d3c")
+	)
+	(fp_line
+		(start -4.15 2.65)
+		(end -4.15 -2.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "83782aec-4695-44d9-afad-09c06ad25a30")
+	)
+	(fp_line
+		(start -3.2 -2.2)
+		(end -2.2 -2.2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "716812b5-3630-4170-a187-76d5663fb303")
+	)
+	(fp_line
+		(start -2.7 -2.7)
+		(end -2.7 -1.7)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d0edb50e-f0f7-43af-bccf-bae88ace4822")
+	)
+	(fp_line
+		(start -2.65 -4.15)
+		(end 4.15 -4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9646454c-0612-44cb-a336-3a699e5f4b89")
+	)
+	(fp_line
+		(start -2.65 4.15)
+		(end -4.15 2.65)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f17ccfb0-c9de-46fd-bd89-ec71ddc33a97")
+	)
+	(fp_line
+		(start 4.15 -4.15)
+		(end 4.15 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "443692f0-5422-4dc2-a8da-339259a48dc2")
+	)
+	(fp_line
+		(start 4.15 4.15)
+		(end -2.65 4.15)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3a28fbc-f55e-4084-8392-7183e88818dd")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "60c31930-a497-4b4a-82bc-b6f5d43b8a62")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "635cda79-baeb-49fc-affa-3b838ed089cf")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -3.4 0)
+		(size 4 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "de8cf5f6-6430-4662-a561-7b342538ddd4")
+	)
+	(pad "2" smd roundrect
+		(at 3.4 0)
+		(size 4 2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "94ce2b4a-fd96-4629-8449-7f7b9957d90f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Library/25THV220M8.pretty/CP_Elec_8x10.5_Rubycon_THV.STEP"
+		(offset
+			(xyz 0 0 -0.2)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
