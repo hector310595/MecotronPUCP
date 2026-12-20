@@ -9,4 +9,5 @@
 	(lib (name "DRV8874PWPR") (type "KiCad") (uri "${KIPRJMOD}/Library/DRV8874PWPR.pretty") (options "") (descr ""))
 	(lib (name "SN74LVC14APWR") (type "KiCad") (uri "${KIPRJMOD}/Library/SN74LVC14APWR.pretty") (options "") (descr ""))
 	(lib (name "25THV220M8") (type "KiCad") (uri "${KIPRJMOD}/Library/25THV220M8.pretty") (options "") (descr ""))
+	(lib (name "Mecotron_PUCP") (type "KiCad") (uri "${KIPRJMOD}/Library/Mecotron_PUCP.pretty") (options "") (descr "Project footprints"))
 )

@@ -10888,7 +10888,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "Mecotron_PUCP:ESP32-S3-WROOM-1_AntennaKeepout"
 			(at 129.54 58.42 0)
 			(hide yes)
 			(show_name no)

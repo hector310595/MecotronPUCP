@@ -1,0 +1,12 @@
+(version 1)
+
+# Mecotron PUCP custom rules (Phase 4, board setup 2026-12-20)
+
+# 0.30 mm between courtyards, for rework and AOI (REQ-F1)
+(rule "Courtyard spacing"
+	(constraint courtyard_clearance (min 0.3mm)))
+
+# Fanout minimum: 0.15 mm only inside a footprint's courtyard, 0.20 mm everywhere else
+(rule "Signal track width outside fanout"
+	(condition "!A.intersectsCourtyard('*')")
+	(constraint track_width (min 0.2mm)))
