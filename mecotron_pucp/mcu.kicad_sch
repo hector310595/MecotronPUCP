@@ -8094,7 +8094,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+		(property "Footprint" "Mecotron_PUCP:SW_SPDT_Shouhan_MSK12C02"
 			(at 217.17 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -11469,7 +11469,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Mecotron_PUCP:SW_Push_1P1T_XKB_TS-1187A"
 			(at 49.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11751,7 +11751,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Mecotron_PUCP:SW_Push_1P1T_XKB_TS-1187A"
 			(at 25.4 97.79 0)
 			(hide yes)
 			(show_name no)
