@@ -761,7 +761,7 @@
 		)
 	)
 	(zone
-		(layers "F.Cu" "B.Cu")
+		(layers "*.Cu")
 		(uuid "c894cbd8-7394-4d31-a365-b2b6a1990ac6")
 		(name "Antenna keepout")
 		(hatch full 0.5)
