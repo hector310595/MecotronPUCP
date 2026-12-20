@@ -11,3 +11,19 @@
 (rule "Signal track width outside fanout"
 	(condition "!A.intersectsCourtyard('*')")
 	(constraint track_width (min 0.35mm)))
+
+# Footprint pad pitch (agreed 2026-12-20). These pad gaps are set by the part's land
+# pattern, not by routing: DRV8874 HTSSOP-16 pins are 0.24 mm apart (motor class asks
+# 0.25 mm), the LSM6DS3 LGA-14 pads 0.15 mm apart. JLCPCB etches 0.1 mm gaps.
+(rule "DRV8874 pin pitch"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U3') && B.memberOfFootprint('U3')) || (A.memberOfFootprint('U5') && B.memberOfFootprint('U5')))")
+	(constraint clearance (min 0.2mm)))
+
+(rule "IMU LGA pad pitch"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U13') && B.memberOfFootprint('U13')")
+	(constraint clearance (min 0.14mm)))
+
+# ESP32-S3-WROOM-1 land pattern: 0.2 mm thermal vias inside the module's GND pad.
+(rule "ESP32 module thermal vias"
+	(condition "A.Type == 'Pad' && A.memberOfFootprint('U2')")
+	(constraint hole_size (min 0.2mm)))
