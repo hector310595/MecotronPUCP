@@ -7,4 +7,5 @@
 	(lib (name "XL-2020RGBC-WS2812B") (type "KiCad") (uri "${KIPRJMOD}/Library/XL-2020RGBC-WS2812B.kicad_sym") (options "") (descr ""))
 	(lib (name "DRV8874PWPR") (type "KiCad") (uri "${KIPRJMOD}/Library/DRV8874PWPR.kicad_sym") (options "") (descr ""))
 	(lib (name "SN74LVC14APWR") (type "KiCad") (uri "${KIPRJMOD}/Library/SN74LVC14APWR.kicad_sym") (options "") (descr ""))
+	(lib (name "Mecotron_PUCP") (type "KiCad") (uri "${KIPRJMOD}/Library/Mecotron_PUCP.kicad_sym") (options "") (descr "Project symbols"))
 )
