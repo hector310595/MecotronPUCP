@@ -22,8 +22,3 @@
 (rule "IMU LGA pad pitch"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U13') && B.memberOfFootprint('U13')")
 	(constraint clearance (min 0.14mm)))
-
-# ESP32-S3-WROOM-1 land pattern: 0.2 mm thermal vias inside the module's GND pad.
-(rule "ESP32 module thermal vias"
-	(condition "A.Type == 'Pad' && A.memberOfFootprint('U2')")
-	(constraint hole_size (min 0.2mm)))
