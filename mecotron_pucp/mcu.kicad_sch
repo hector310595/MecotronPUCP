@@ -4860,6 +4860,16 @@
 		)
 		(uuid "0d8d5613-9287-4606-a06b-d56a8b48c931")
 	)
+	(label "LED1"
+		(at 102.87 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "154866c8-823c-4307-b228-ef37dd944eb0")
+	)
 	(label "BOOT"
 		(at 49.53 82.55 0)
 		(effects
@@ -4909,6 +4919,16 @@
 			(justify left bottom)
 		)
 		(uuid "2b81ab58-5f79-4ed2-98cc-5ab763b2b1ba")
+	)
+	(label "EN"
+		(at 91.44 179.07 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d1eafd3-7073-4d98-a038-23eaa6baecfa")
 	)
 	(label "MOTOR_nEN"
 		(at 215.9 147.32 0)
@@ -4980,15 +5000,15 @@
 		)
 		(uuid "7671fe5a-3dfd-4c53-b7ab-7921a68a7016")
 	)
-	(label "LED1"
-		(at 105.41 66.04 0)
+	(label "LED2"
+		(at 102.87 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "768a00bb-10f9-46b9-8901-a0988a450865")
+		(uuid "899ee7b9-7a2a-4e05-ab17-29c385eeab80")
 	)
 	(label "EN"
 		(at 107.95 38.1 0)
@@ -4999,16 +5019,6 @@
 			(justify left bottom)
 		)
 		(uuid "8a639c00-ddcc-4029-b2f8-bc34807f7662")
-	)
-	(label "LED2"
-		(at 105.41 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a837730-3c0e-4a77-8cbb-e49e7ef5a4ad")
 	)
 	(label "TP_CTRL_TICK"
 		(at 99.06 50.8 0)
@@ -5060,6 +5070,41 @@
 		)
 		(uuid "d8c970db-e24e-4bf2-93fa-48ab1455c2ef")
 	)
+	(global_label "SENS_ON"
+		(shape output)
+		(at 91.44 186.69 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "922d8f82-9d1b-453e-9e45-73224c42a03b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 91.44 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(hierarchical_label "IR_SIDE"
+		(shape input)
+		(at 105.41 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0bac848e-eac7-40a2-b3cd-6c3a11fdf946")
+	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
 		(at 151.13 73.66 0)
@@ -5104,6 +5149,17 @@
 		)
 		(uuid "2bdb4bc5-406d-4c72-bdce-76a0dabe90fa")
 	)
+	(hierarchical_label "IR_FRONT"
+		(shape input)
+		(at 105.41 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "35104981-ace9-4921-9c44-70af93eee583")
+	)
 	(hierarchical_label "PEND_ENC_A"
 		(shape input)
 		(at 151.13 66.04 0)
@@ -5115,28 +5171,6 @@
 		)
 		(uuid "3db3f12b-5f5c-40d2-8959-f1ab4ccc5249")
 	)
-	(hierarchical_label "PEND_AN"
-		(shape input)
-		(at 102.87 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "42998eb1-e381-49b5-b505-6e79d2fc1931")
-	)
-	(hierarchical_label "IR_FRONT"
-		(shape input)
-		(at 102.87 53.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4776ab84-02d0-41c8-bea8-e97be7179516")
-	)
 	(hierarchical_label "MOTB_IN2"
 		(shape output)
 		(at 104.14 78.74 180)
@@ -5147,6 +5181,39 @@
 			(justify right)
 		)
 		(uuid "55bd4bfb-1a9b-458a-95ce-11717ad3aab1")
+	)
+	(hierarchical_label "IMOT_A"
+		(shape input)
+		(at 102.87 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "562602dc-ccc6-4247-8285-2f2c53520829")
+	)
+	(hierarchical_label "PEND_AN"
+		(shape input)
+		(at 97.79 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "562a4279-33e8-426e-83d8-3a08944a2bb5")
+	)
+	(hierarchical_label "VMOT_SNS"
+		(shape input)
+		(at 102.87 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "581a168e-42f9-4679-8ddb-47efeb789bf7")
 	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
@@ -5183,14 +5250,14 @@
 	)
 	(hierarchical_label "AUX_AN"
 		(shape input)
-		(at 102.87 63.5 180)
+		(at 102.87 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "9ab8496c-b3c4-4bb4-b281-a0443e5bb848")
+		(uuid "91bb3b79-ac5b-4a5f-8051-1bfd3a360c55")
 	)
 	(hierarchical_label "ENCA_A"
 		(shape input)
@@ -5225,17 +5292,6 @@
 		)
 		(uuid "a8b4b35e-e0bf-47cc-883e-197025240f3f")
 	)
-	(hierarchical_label "IMOT_A"
-		(shape input)
-		(at 97.79 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa807cf6-dd6f-416a-af74-acc1341d4247")
-	)
 	(hierarchical_label "MOTB_IN1"
 		(shape output)
 		(at 104.14 76.2 180)
@@ -5269,28 +5325,6 @@
 		)
 		(uuid "ba698842-0bb3-493f-bfbb-91d29959dbd5")
 	)
-	(hierarchical_label "VMOT_SNS"
-		(shape input)
-		(at 102.87 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c0b7cece-1660-4311-a216-d65c3e0b8922")
-	)
-	(hierarchical_label "IR_SIDE"
-		(shape input)
-		(at 102.87 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c7075950-8d24-4d69-af36-41142984d5f2")
-	)
 	(hierarchical_label "DRV_nSLEEP"
 		(shape output)
 		(at 247.65 133.35 180)
@@ -5312,6 +5346,129 @@
 			(justify left)
 		)
 		(uuid "da1bffa1-e5de-40e2-a7b3-0621cad445a6")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 91.44 182.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0395dac3-7a28-4605-a894-9d4754f5f290")
+		(property "Reference" "R55"
+			(at 93.98 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 93.98 184.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF1002T5E"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25804"
+			(at 91.44 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2b24c03d-1eee-4f77-88a0-7d30dccb6f7b")
+		)
+		(pin "2"
+			(uuid "b8096c7b-814f-4f05-8007-fd079636c137")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/c1938331-fe1e-4138-87de-622d21451bde"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:+5V")
