@@ -3473,6 +3473,18 @@
 		)
 		(uuid "f2e5b2d0-f860-4bc8-be16-440ea0745177")
 	)
+	(rectangle
+		(start 66.04 170.18)
+		(end 124.46 191.77)
+		(stroke
+			(width 0.1524)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f8421fe3-1a66-4764-9f08-31845be75d27")
+	)
 	(text "LEDS DE ESTADO"
 		(exclude_from_sim no)
 		(at 20.32 125.73 0)
@@ -3498,6 +3510,19 @@
 			(justify left bottom)
 		)
 		(uuid "493eeff0-3cf0-4939-b317-3d9c9112f5c1")
+	)
+	(text "ARRANQUE DE SENSORES (SENS_ON)"
+		(exclude_from_sim no)
+		(at 67.31 172.72 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "5120e01c-407a-4e22-9f39-b7c22a55c9b4")
 	)
 	(text "UART / PROGRAMACIÓN"
 		(exclude_from_sim no)
@@ -3537,6 +3562,18 @@
 			(justify left bottom)
 		)
 		(uuid "8339d14b-2bf5-4ce0-a4c9-ffcdd4ea92d8")
+	)
+	(text "SENS_ON enciende 5V_IR y 5V_AUX (hoja Input Output)"
+		(exclude_from_sim no)
+		(at 67.31 189.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+		(uuid "90b300d4-8f6f-42f4-a35f-310f5474def7")
 	)
 	(text "RESET Y BOOT"
 		(exclude_from_sim no)
@@ -4132,6 +4169,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 181.61) (xy 107.95 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f5c0685-5423-417a-9e6b-94d58b0d20ea")
+	)
+	(wire
+		(pts
 			(xy 48.26 149.86) (xy 52.07 149.86)
 		)
 		(stroke
@@ -4199,6 +4246,16 @@
 			(type default)
 		)
 		(uuid "69c1047b-100e-4232-8392-c5d20a2277ac")
+	)
+	(wire
+		(pts
+			(xy 80.01 181.61) (xy 90.17 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bfc1a6f-2c56-4f1c-8e6d-ebb7da2e2302")
 	)
 	(wire
 		(pts
@@ -4980,15 +5037,15 @@
 		)
 		(uuid "7671fe5a-3dfd-4c53-b7ab-7921a68a7016")
 	)
-	(label "LED1"
-		(at 105.41 66.04 0)
+	(label "EN"
+		(at 80.01 181.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
-		(uuid "768a00bb-10f9-46b9-8901-a0988a450865")
+		(uuid "823ca708-a6eb-4fd6-8cbc-1b432ed14822")
 	)
 	(label "EN"
 		(at 107.95 38.1 0)
@@ -4999,16 +5056,6 @@
 			(justify left bottom)
 		)
 		(uuid "8a639c00-ddcc-4029-b2f8-bc34807f7662")
-	)
-	(label "LED2"
-		(at 105.41 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "8a837730-3c0e-4a77-8cbb-e49e7ef5a4ad")
 	)
 	(label "TP_CTRL_TICK"
 		(at 99.06 50.8 0)
@@ -5059,6 +5106,61 @@
 			(justify left bottom)
 		)
 		(uuid "d8c970db-e24e-4bf2-93fa-48ab1455c2ef")
+	)
+	(label "LED2"
+		(at 102.87 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ded6d092-4992-4d07-80eb-9b6023c0b024")
+	)
+	(label "LED1"
+		(at 102.87 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f51622d1-396b-4e81-9bf0-ad59da1cda38")
+	)
+	(global_label "SENS_ON"
+		(shape output)
+		(at 107.95 181.61 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "018f0e87-b850-4b01-acc6-95800542d496")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.95 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(hierarchical_label "AUX_AN"
+		(shape input)
+		(at 102.87 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "035977b7-cc31-4fc7-b6eb-fe11245dabbd")
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape bidirectional)
@@ -5115,27 +5217,27 @@
 		)
 		(uuid "3db3f12b-5f5c-40d2-8959-f1ab4ccc5249")
 	)
-	(hierarchical_label "PEND_AN"
+	(hierarchical_label "IR_SIDE"
 		(shape input)
-		(at 102.87 58.42 180)
+		(at 105.41 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "42998eb1-e381-49b5-b505-6e79d2fc1931")
+		(uuid "4eb67289-70a7-4386-a1c7-66dd64f8814b")
 	)
 	(hierarchical_label "IR_FRONT"
 		(shape input)
-		(at 102.87 53.34 180)
+		(at 105.41 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right)
 		)
-		(uuid "4776ab84-02d0-41c8-bea8-e97be7179516")
+		(uuid "50a804ac-74f5-4128-aa60-990b31f6f4c6")
 	)
 	(hierarchical_label "MOTB_IN2"
 		(shape output)
@@ -5147,6 +5249,28 @@
 			(justify right)
 		)
 		(uuid "55bd4bfb-1a9b-458a-95ce-11717ad3aab1")
+	)
+	(hierarchical_label "IMOT_A"
+		(shape input)
+		(at 102.87 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "67ba4945-1ee5-4aa9-b6a3-d814c6aa63af")
+	)
+	(hierarchical_label "VMOT_SNS"
+		(shape input)
+		(at 102.87 63.5 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "6e88913a-df46-44b4-9b04-15f7d591479e")
 	)
 	(hierarchical_label "USB_DP"
 		(shape bidirectional)
@@ -5181,17 +5305,6 @@
 		)
 		(uuid "88022ba6-ca39-408d-93f0-0f7bd1519738")
 	)
-	(hierarchical_label "AUX_AN"
-		(shape input)
-		(at 102.87 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9ab8496c-b3c4-4bb4-b281-a0443e5bb848")
-	)
 	(hierarchical_label "ENCA_A"
 		(shape input)
 		(at 104.14 81.28 180)
@@ -5224,17 +5337,6 @@
 			(justify right)
 		)
 		(uuid "a8b4b35e-e0bf-47cc-883e-197025240f3f")
-	)
-	(hierarchical_label "IMOT_A"
-		(shape input)
-		(at 97.79 45.72 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "aa807cf6-dd6f-416a-af74-acc1341d4247")
 	)
 	(hierarchical_label "MOTB_IN1"
 		(shape output)
@@ -5269,28 +5371,6 @@
 		)
 		(uuid "ba698842-0bb3-493f-bfbb-91d29959dbd5")
 	)
-	(hierarchical_label "VMOT_SNS"
-		(shape input)
-		(at 102.87 60.96 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c0b7cece-1660-4311-a216-d65c3e0b8922")
-	)
-	(hierarchical_label "IR_SIDE"
-		(shape input)
-		(at 102.87 55.88 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "c7075950-8d24-4d69-af36-41142984d5f2")
-	)
 	(hierarchical_label "DRV_nSLEEP"
 		(shape output)
 		(at 247.65 133.35 180)
@@ -5312,6 +5392,17 @@
 			(justify left)
 		)
 		(uuid "da1bffa1-e5de-40e2-a7b3-0621cad445a6")
+	)
+	(hierarchical_label "PEND_AN"
+		(shape input)
+		(at 97.79 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "e6e513a2-5ba4-4d30-85f3-2fc48f55a0e2")
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -7051,6 +7142,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R")
+		(at 93.98 181.61 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "475389d0-549a-4677-8ee9-fb21099d5477")
+		(property "Reference" "R55"
+			(at 93.98 179.07 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 93.98 184.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF1002T5E"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25804"
+			(at 93.98 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "972b53a5-dbe2-4ab8-b0ba-4db90f5b4edd")
+		)
+		(pin "2"
+			(uuid "3783d2a9-1439-4564-8a49-498c09dbce0e")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/c1938331-fe1e-4138-87de-622d21451bde"
+					(reference "R55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 49.53 93.98 0)
 		(unit 1)
@@ -8094,7 +8308,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPDT_Shouhan_MSK12C02"
+		(property "Footprint" "Mecotron_PUCP:SW_SPDT_Shouhan_MSK12C02"
 			(at 217.17 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -10888,7 +11102,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-S3-WROOM-1"
+		(property "Footprint" "Mecotron_PUCP:ESP32-S3-WROOM-1_AntennaKeepout"
 			(at 129.54 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -11469,7 +11683,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Mecotron_PUCP:SW_Push_1P1T_XKB_TS-1187A"
 			(at 49.53 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11751,7 +11965,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A"
+		(property "Footprint" "Mecotron_PUCP:SW_Push_1P1T_XKB_TS-1187A"
 			(at 25.4 97.79 0)
 			(hide yes)
 			(show_name no)

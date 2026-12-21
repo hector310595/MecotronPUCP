@@ -1321,6 +1321,215 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mecotron_PUCP:TPS22918DBV"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TPS22918DBV"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "5.5 V, 2 A, 52 mOhm load switch, adjustable rise time (CT) and quick output discharge (QOD), SOT-23-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "load switch power distribution"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TPS22918DBV_0_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "TPS22918DBV_1_1"
+				(pin power_in line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "ON"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "CT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "QOD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Power_Protection:SRV05-4"
 			(pin_names
 				(offset 0)
@@ -3296,6 +3505,18 @@
 		)
 	)
 	(rectangle
+		(start 15.24 241.3)
+		(end 140.97 279.4)
+		(stroke
+			(width 0.1524)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "12f8a767-a346-4a5b-8612-25f4ec542756")
+	)
+	(rectangle
 		(start 149.86 143.51)
 		(end 276.86 196.85)
 		(stroke
@@ -3330,6 +3551,18 @@
 			(type none)
 		)
 		(uuid "7ac6107a-d14f-455f-a377-fe8147d4617e")
+	)
+	(rectangle
+		(start 149.86 241.3)
+		(end 276.86 279.4)
+		(stroke
+			(width 0.1524)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "917b541b-ad59-4676-92c2-196246c25193")
 	)
 	(rectangle
 		(start 15.24 149.86)
@@ -3403,6 +3636,19 @@
 		)
 		(uuid "cfa5c7a6-1a9b-4c57-842d-23b425d8ef8c")
 	)
+	(text "ALIMENTACIÓN CONMUTADA DE SENSORES IR (5V_IR)"
+		(exclude_from_sim no)
+		(at 16.51 243.84 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "12a4bc5b-4f28-4139-8323-2d342ea78ddd")
+	)
 	(text "PULL-UPS DE ENCODER"
 		(exclude_from_sim no)
 		(at 16.51 152.4 0)
@@ -3429,6 +3675,18 @@
 		)
 		(uuid "52cca39d-d78f-4e17-a416-4f79f5cc8ce2")
 	)
+	(text "Alimenta J11 y la referencia LM4040 (R47). ON = SENS_ON"
+		(exclude_from_sim no)
+		(at 151.13 276.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+		(uuid "5eb67268-314b-4a27-99fb-bec0a5d79c86")
+	)
 	(text "PROTECCIÓN ESD DE CONECTORES"
 		(exclude_from_sim no)
 		(at 151.13 24.13 0)
@@ -3454,6 +3712,19 @@
 			(justify left bottom)
 		)
 		(uuid "7b24567b-7612-407b-8225-772c009985c0")
+	)
+	(text "ALIMENTACIÓN CONMUTADA AUX Y REFERENCIA (5V_AUX)"
+		(exclude_from_sim no)
+		(at 151.13 243.84 0)
+		(effects
+			(font
+				(size 1.524 1.524)
+				(thickness 0.3048)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "ab3f08d0-b169-48bb-b268-a164a75fa8b7")
 	)
 	(text "SENSORES IR (FRONTAL Y LATERAL)"
 		(exclude_from_sim no)
@@ -3490,6 +3761,18 @@
 			)
 		)
 		(uuid "e826c6df-a7b9-4f9b-8c7c-08cdb69859be")
+	)
+	(text "Alimenta J10, J12 y C50-C53. ON = SENS_ON (sigue a EN, R55 en hoja MCU)"
+		(exclude_from_sim no)
+		(at 16.51 276.86 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1524)
+			)
+			(justify left bottom)
+		)
+		(uuid "eadb1518-e551-46da-9d99-d78ea4674997")
 	)
 	(text "DESACOPLE 3V3"
 		(exclude_from_sim no)
@@ -3597,10 +3880,28 @@
 		(uuid "5704f40a-1549-4835-8ba5-811c6b21d892")
 	)
 	(junction
+		(at 228.6 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "674ab23a-42db-4edf-8eb3-b5ed87e8378b")
+	)
+	(junction
+		(at 53.34 259.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fb060f8-4f98-4288-8053-a129e18a0d93")
+	)
+	(junction
 		(at 66.04 36.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7093ec88-c4d8-4079-88ba-9162fa4e4562")
+	)
+	(junction
+		(at 187.96 259.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c8a7728-42fa-4d5a-899a-1c4f7a409d62")
 	)
 	(junction
 		(at 337.82 193.04)
@@ -3625,6 +3926,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "897c1d87-0886-48bc-815b-31804bb415d6")
+	)
+	(junction
+		(at 93.98 256.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8bf080cd-cd62-424f-86cb-3849e2c6fbfb")
 	)
 	(junction
 		(at 350.52 107.95)
@@ -4076,6 +4383,16 @@
 	)
 	(wire
 		(pts
+			(xy 223.52 256.54) (xy 238.76 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c834879-bde6-41fc-bac0-02a38424b852")
+	)
+	(wire
+		(pts
 			(xy 229.87 177.8) (xy 229.87 182.88)
 		)
 		(stroke
@@ -4093,6 +4410,16 @@
 			(type default)
 		)
 		(uuid "1d95206d-5afe-4178-bd2e-376d3cb25f06")
+	)
+	(wire
+		(pts
+			(xy 88.9 256.54) (xy 104.14 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e4afa93-f7df-4ee1-81c6-9b2f488a82e7")
 	)
 	(wire
 		(pts
@@ -4316,6 +4643,16 @@
 	)
 	(wire
 		(pts
+			(xy 180.34 259.08) (xy 203.2 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ab0dc53-2eeb-4406-8113-b4c0cc1f428b")
+	)
+	(wire
+		(pts
 			(xy 43.18 128.27) (xy 52.07 128.27)
 		)
 		(stroke
@@ -4353,6 +4690,16 @@
 			(type default)
 		)
 		(uuid "408c8ff7-ebd6-48a1-a0b6-ff3909f45806")
+	)
+	(wire
+		(pts
+			(xy 25.4 256.54) (xy 68.58 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40a2fa55-07c0-4010-aec9-77d4e8718e03")
 	)
 	(wire
 		(pts
@@ -4606,6 +4953,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 259.08) (xy 93.98 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61c50c4e-9635-4e2e-a9a3-64e617415637")
+	)
+	(wire
+		(pts
 			(xy 86.36 163.83) (xy 86.36 166.37)
 		)
 		(stroke
@@ -4703,6 +5060,16 @@
 			(type default)
 		)
 		(uuid "6d28c692-a6dc-4a4d-acd4-0d68099e07a3")
+	)
+	(wire
+		(pts
+			(xy 93.98 259.08) (xy 93.98 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6db69e4b-bf39-4d8a-89f1-330f95981121")
 	)
 	(wire
 		(pts
@@ -4916,6 +5283,16 @@
 	)
 	(wire
 		(pts
+			(xy 160.02 256.54) (xy 203.2 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a25d050-70a7-4d32-a097-4443b766e8f5")
+	)
+	(wire
+		(pts
 			(xy 328.93 44.45) (xy 335.28 44.45)
 		)
 		(stroke
@@ -5123,6 +5500,16 @@
 			(type default)
 		)
 		(uuid "a5c93a1e-6f04-41ba-b5db-10bdd74e3f8a")
+	)
+	(wire
+		(pts
+			(xy 45.72 259.08) (xy 68.58 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5dfeb1e-b121-445d-a156-4c353e391874")
 	)
 	(wire
 		(pts
@@ -5493,6 +5880,16 @@
 			(type default)
 		)
 		(uuid "cc5de08f-4306-42f6-82bf-7a49d332af12")
+	)
+	(wire
+		(pts
+			(xy 228.6 259.08) (xy 228.6 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc83e52b-4035-4222-9ad9-7e4563d0ff8e")
 	)
 	(wire
 		(pts
@@ -5894,6 +6291,16 @@
 		)
 		(uuid "fe98190c-1cfd-4cd4-8aea-c20f8b7454d1")
 	)
+	(wire
+		(pts
+			(xy 223.52 259.08) (xy 228.6 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff4bc70e-40b2-4b4e-868e-d21bf72e0922")
+	)
 	(label "I2C_SCL"
 		(at 99.06 213.36 0)
 		(effects
@@ -5974,6 +6381,16 @@
 		)
 		(uuid "3cda87b3-eeea-4d69-aa5d-a92659e75a30")
 	)
+	(label "5V_AUX"
+		(at 229.87 156.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3f108c40-d2bf-4ed5-bc5b-38a5b177d33b")
+	)
 	(label "PEND_B_RAW"
 		(at 105.41 181.61 0)
 		(effects
@@ -6034,6 +6451,16 @@
 		)
 		(uuid "6d7ecf35-8bea-4fba-b294-4dc0cfc7accf")
 	)
+	(label "5V_IR"
+		(at 104.14 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b09938d-d9aa-457b-9026-edc43f563911")
+	)
 	(label "I2C_SCL"
 		(at 327.66 203.2 0)
 		(effects
@@ -6043,6 +6470,16 @@
 			(justify left bottom)
 		)
 		(uuid "804598b1-9fda-44a2-9d5b-9b390ec19fc4")
+	)
+	(label "5V_AUX"
+		(at 238.76 256.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a56798c-17e8-4c65-ab0c-a7ac75293582")
 	)
 	(label "ENCA_A_RAW"
 		(at 157.48 52.07 0)
@@ -6094,6 +6531,16 @@
 		)
 		(uuid "abe25e4d-d207-4122-9c4f-36073d99eda0")
 	)
+	(label "5V_AUX"
+		(at 330.2 135.89 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b8aa0d67-671d-42e9-bb2a-6f2d2b67c829")
+	)
 	(label "IR_FRONT_RAW"
 		(at 218.44 107.95 0)
 		(effects
@@ -6123,6 +6570,16 @@
 			(justify left bottom)
 		)
 		(uuid "c4222df2-3564-440c-8143-decf6223d2ba")
+	)
+	(label "5V_IR"
+		(at 342.9 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c5576a37-21e5-419b-9136-2ae4b4f9a5a6")
 	)
 	(label "PEND_AN_RAW"
 		(at 154.94 177.8 0)
@@ -6204,6 +6661,16 @@
 		)
 		(uuid "e9f41400-6348-4b67-ac52-0b6729ccc311")
 	)
+	(label "5V_IR"
+		(at 341.63 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eb19093e-6272-4604-bcf7-b084fb368f70")
+	)
 	(label "PEND_A_RAW"
 		(at 22.86 111.76 0)
 		(effects
@@ -6213,6 +6680,54 @@
 			(justify left bottom)
 		)
 		(uuid "f16965ad-54ac-47b5-9cc7-f76332ee6af3")
+	)
+	(global_label "SENS_ON"
+		(shape input)
+		(at 180.34 259.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "493b4b76-2116-4f5d-83e3-2d2471331edd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "SENS_ON"
+		(shape input)
+		(at 45.72 259.08 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a21ac732-e029-4f72-9b6d-cb152e1ed607")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 45.72 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(hierarchical_label "ENCB_B_RAW"
 		(shape input)
@@ -6673,8 +7188,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 229.87 156.21 0)
+		(lib_id "Device:C")
+		(at 68.58 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6682,11 +7197,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "072c6790-af94-458c-be52-3aac781226c4")
-		(property "Reference" "#PWR0102"
-			(at 229.87 160.02 0)
-			(hide yes)
+		(uuid "06ffe4e3-62b9-450d-9da7-9a640779b704")
+		(property "Reference" "C58"
+			(at 63.5 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6695,8 +7208,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 229.87 151.13 0)
+		(property "Value" "22n"
+			(at 63.5 266.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6705,8 +7218,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 229.87 156.21 0)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 68.58 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6717,7 +7230,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 156.21 0)
+			(at 68.58 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6727,8 +7240,30 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 229.87 156.21 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C696861"
+			(at 68.58 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6739,12 +7274,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "861657cb-5be9-4dad-be78-a03662c71c16")
+			(uuid "205de438-93ae-45f8-965d-cdcc27681182")
+		)
+		(pin "2"
+			(uuid "1699504d-e23e-4b6c-8059-ad1a6651ceda")
 		)
 		(instances
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
-					(reference "#PWR0102")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -7272,6 +7810,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 203.2 269.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0bf8fbbc-0573-4f5c-8926-6c313dbbe287")
+		(property "Reference" "#PWR0155"
+			(at 203.2 275.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 203.2 273.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 203.2 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 203.2 269.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3ab183c3-e57d-43f8-b417-0452aa51a3f5")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -8460,6 +9075,129 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 160.02 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "37da8dee-88a8-49d7-ab7e-8fca95a1b355")
+		(property "Reference" "C57"
+			(at 162.56 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 162.56 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL10A105KB8NNNC"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C15849"
+			(at 160.02 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9916030d-4085-45fe-9d3f-b5424be8d740")
+		)
+		(pin "2"
+			(uuid "61321a73-2fd9-4b9a-91af-fba3f3ca10aa")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "C57")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 346.71 54.61 0)
 		(unit 1)
 		(body_style 1)
@@ -8838,6 +9576,129 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 53.34 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d16eb0d-4717-43b5-b4e3-b7a8f7165354")
+		(property "Reference" "C60"
+			(at 55.88 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 55.88 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C14663"
+			(at 53.34 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1abf5356-e9e1-4e73-bc66-d2ed94d7df28")
+		)
+		(pin "2"
+			(uuid "e11f3350-804f-4fe1-b804-915e7669ccb7")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 52.07 115.57 0)
 		(unit 1)
 		(body_style 1)
@@ -8957,84 +9818,6 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "C38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 330.2 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "42ac4760-1561-4380-a9bf-ff35686debda")
-		(property "Reference" "#PWR0124"
-			(at 330.2 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 330.2 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 330.2 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 330.2 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 330.2 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a18aba26-9358-4cbb-8644-afc99ad00307")
-		)
-		(instances
-			(project "mecotron_pucp"
-				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
-					(reference "#PWR0124")
 					(unit 1)
 				)
 			)
@@ -9588,6 +10371,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 160.02 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "54ee9466-99ab-4e0f-9ef2-83a507fed0be")
+		(property "Reference" "#PWR0153"
+			(at 160.02 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 160.02 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 160.02 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "922f9126-5d78-429b-934e-f8bb40d460c3")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0153")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 358.14 54.61 0)
 		(unit 1)
@@ -10085,6 +10945,141 @@
 		)
 	)
 	(symbol
+		(lib_id "Mecotron_PUCP:TPS22918DBV")
+		(at 78.74 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d142af4-0c0c-45cb-8ce2-7afdefd4267f")
+		(property "Reference" "U21"
+			(at 78.74 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22918DBV"
+			(at 78.74 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.5 V 2 A load switch, ON active high, CT and QOD"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS22918DBVR"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C131941"
+			(at 78.74 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "47be7494-1bf2-457b-bdd0-c09591b9f153")
+		)
+		(pin "2"
+			(uuid "233eaf26-1b8f-46c4-8882-36f2b6d8b020")
+		)
+		(pin "3"
+			(uuid "40346c01-567d-437b-97c4-0c6e338461cc")
+		)
+		(pin "4"
+			(uuid "cd20cd57-f31e-487d-862b-a0ff66aa17a4")
+		)
+		(pin "5"
+			(uuid "8e5b654d-8f0d-4426-b082-edc3e53efbf3")
+		)
+		(pin "6"
+			(uuid "940501b4-fed0-43c8-9295-8c8c018e07dc")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "U21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 328.93 191.77 0)
 		(unit 1)
@@ -10283,6 +11278,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "C44")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 25.4 264.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "6281de1a-ad58-416e-b989-4cf813b442ae")
+		(property "Reference" "#PWR0148"
+			(at 25.4 270.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 25.4 267.97 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 25.4 264.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "442c2f3f-d2c8-4e08-a2fd-ee4348e0ada8")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0148")
 					(unit 1)
 				)
 			)
@@ -11284,6 +12356,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "#PWR088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 53.34 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7f34e0fd-f480-4bb0-85f7-0285ff4af21c")
+		(property "Reference" "#PWR0149"
+			(at 53.34 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 53.34 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 53.34 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b9c5ea03-74ab-463c-a1e9-fb8cbec94e1e")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -12840,6 +13989,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 187.96 262.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9d4a249d-28dd-4b9c-9824-4ffe4acc6b35")
+		(property "Reference" "C61"
+			(at 190.5 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100n"
+			(at 190.5 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CC0603KRX7R9BB104"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C14663"
+			(at 187.96 262.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "09638010-790d-4280-ae20-dc9f1d794ef4")
+		)
+		(pin "2"
+			(uuid "f7acb5fd-078b-48ee-8112-3271c9dc0fdc")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "C61")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 350.52 107.95 0)
 		(unit 1)
@@ -13528,6 +14800,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "R43")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 25.4 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a89b4307-f844-4531-b986-1ec9820f14df")
+		(property "Reference" "#PWR0147"
+			(at 25.4 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 25.4 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 25.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 25.4 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0085de8a-6998-47a6-9504-039206d02093")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0147")
 					(unit 1)
 				)
 			)
@@ -14792,8 +16141,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 342.9 50.8 0)
+		(lib_id "power:GND")
+		(at 68.58 269.24 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14801,10 +16150,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "c45afd09-523e-4fd6-9e97-a74793f4d860")
-		(property "Reference" "#PWR0123"
-			(at 342.9 54.61 0)
+		(uuid "c20817d3-bf9f-4edf-b623-e2e15c78b4fe")
+		(property "Reference" "#PWR0150"
+			(at 68.58 275.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14814,8 +16162,8 @@
 				)
 			)
 		)
-		(property "Value" "+5V"
-			(at 342.9 45.72 0)
+		(property "Value" "GND"
+			(at 68.58 273.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14825,7 +16173,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 342.9 50.8 0)
+			(at 68.58 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14836,7 +16184,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 342.9 50.8 0)
+			(at 68.58 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14846,8 +16194,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 342.9 50.8 0)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 68.58 269.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14858,12 +16206,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "858def94-a051-4bfc-8eeb-28727e28e4aa")
+			(uuid "8560baa6-194d-489b-99c7-c2ef510e3ec2")
 		)
 		(instances
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
-					(reference "#PWR0123")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -15760,6 +17108,129 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 25.4 260.35 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e00eb107-2c40-4cf3-93d7-f396b0a06ccb")
+		(property "Reference" "C56"
+			(at 27.94 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1u"
+			(at 27.94 261.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Samsung"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "CL10A105KB8NNNC"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C15849"
+			(at 25.4 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb721e24-a416-4650-88df-bb3715dec880")
+		)
+		(pin "2"
+			(uuid "856916f1-4bc4-4009-baee-73c72e883a5f")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 52.07 138.43 0)
 		(unit 1)
@@ -15915,84 +17386,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 341.63 99.06 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e3b9ab6f-e0bf-4303-a066-086de9a4df8a")
-		(property "Reference" "#PWR0125"
-			(at 341.63 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 341.63 93.98 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 341.63 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 341.63 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 341.63 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "40ecc1ad-dc5d-412a-aa6e-2adc05e82ef4")
-		)
-		(instances
-			(project "mecotron_pucp"
-				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
-					(reference "#PWR0125")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 66.04 40.64 0)
 		(unit 1)
@@ -16113,6 +17506,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 187.96 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e4b2e921-10be-46a0-85b4-b3128f670831")
+		(property "Reference" "#PWR0154"
+			(at 187.96 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 187.96 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 187.96 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 187.96 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 187.96 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "24df5c05-7645-4b96-9252-f0b5a9d77a13")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -16529,6 +17999,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 78.74 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e6f8b3c0-30f8-4ff7-9c1f-e2cf35c1ed24")
+		(property "Reference" "#PWR0151"
+			(at 78.74 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 78.74 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 78.74 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb8e2872-655a-4c90-b3cc-a52038a14479")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0151")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 246.38 92.71 0)
 		(unit 1)
@@ -16738,6 +18285,83 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5V")
+		(at 160.02 256.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e9fb1f53-aae6-4d2b-a615-29339c5a89d2")
+		(property "Reference" "#PWR0152"
+			(at 160.02 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 160.02 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 160.02 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 160.02 256.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "92b67f57-dbc0-4b1d-8434-b43a89cd4931")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -16959,6 +18583,184 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 203.2 265.43 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eff821f6-44fd-4a71-a763-d91add0fd9bf")
+		(property "Reference" "C59"
+			(at 198.12 264.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22n"
+			(at 198.12 266.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C696861"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82ad26de-ce89-4555-b6a5-79f3be32b65a")
+		)
+		(pin "2"
+			(uuid "1ea53db3-587d-4092-a4b6-c2b56f01d6a9")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "C59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 213.36 266.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f043bfa3-c76c-465f-95ab-aaf3b36c7c4e")
+		(property "Reference" "#PWR0156"
+			(at 213.36 273.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 270.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 213.36 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 213.36 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\""
+			(at 213.36 266.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f3c8036-263f-4ee5-87d2-34f83fb94cf5")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "#PWR0156")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 316.23 139.7 0)
 		(unit 1)
@@ -17031,6 +18833,141 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
 					(reference "#PWR0120")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mecotron_PUCP:TPS22918DBV")
+		(at 213.36 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fae06ef6-8348-4f29-b7f1-7d9e399d8c97")
+		(property "Reference" "U22"
+			(at 213.36 250.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS22918DBV"
+			(at 213.36 252.73 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22918.pdf"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "5.5 V 2 A load switch, ON active high, CT and QOD"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Texas Instruments"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TPS22918DBVR"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C131941"
+			(at 213.36 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4ac74789-a8d6-4141-abc7-bf6b9cf04301")
+		)
+		(pin "2"
+			(uuid "5640bf8d-ed07-4adb-8a38-ab6487a6c640")
+		)
+		(pin "3"
+			(uuid "a2d12c26-fb81-4e92-9a49-88d8515c482e")
+		)
+		(pin "4"
+			(uuid "89e01818-fa57-43b3-b556-04261dbc4e1c")
+		)
+		(pin "5"
+			(uuid "d52ed841-145c-48a4-92f4-7fffb8206bdb")
+		)
+		(pin "6"
+			(uuid "0aa1a66c-9c50-429d-9a7c-3bc4885b95d4")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/b73aeda2-857c-44ea-bc33-212372627ef9"
+					(reference "U22")
 					(unit 1)
 				)
 			)

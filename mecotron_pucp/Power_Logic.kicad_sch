@@ -4995,7 +4995,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Inductor_SMD:L_Taiyo-Yuden_NR-60xx"
+		(property "Footprint" "Mecotron_PUCP:L_cjiang_FNR6045"
 			(at 143.51 41.91 0)
 			(hide yes)
 			(show_name no)
