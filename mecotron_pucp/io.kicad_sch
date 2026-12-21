@@ -3675,7 +3675,7 @@
 		)
 		(uuid "52cca39d-d78f-4e17-a416-4f79f5cc8ce2")
 	)
-	(text "Alimenta J11 y la referencia LM4040 (R47). ON = SENS_ON"
+	(text "Alimenta J11 y la referencia LM4040 (R47). ON = SENS_ON_AUX (sigue a EN, R56 en hoja MCU)"
 		(exclude_from_sim no)
 		(at 151.13 276.86 0)
 		(effects
@@ -4056,16 +4056,16 @@
 		(uuid "42a0c507-a6a9-4083-b682-bcf4803fd73b")
 	)
 	(no_connect
-		(at 259.08 113.03)
-		(uuid "530530fb-0a0b-4fbc-9bae-fa863ea828ef")
-	)
-	(no_connect
 		(at 162.56 107.95)
 		(uuid "6f7422ab-2112-4b66-bb00-89e9d6176aa0")
 	)
 	(no_connect
 		(at 370.84 193.04)
 		(uuid "797e693a-4477-44b1-ad13-60156fc9b45e")
+	)
+	(no_connect
+		(at 233.68 113.03)
+		(uuid "884d711c-ca18-4a91-981e-4afb72229cd2")
 	)
 	(no_connect
 		(at 162.56 113.03)
@@ -4843,16 +4843,6 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 113.03) (xy 233.68 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52bd1e0c-80f6-4374-a781-e682bb7a0bb3")
-	)
-	(wire
-		(pts
 			(xy 360.68 44.45) (xy 339.09 44.45)
 		)
 		(stroke
@@ -5170,6 +5160,16 @@
 			(type default)
 		)
 		(uuid "769162a6-8dba-43b4-b855-52dde0602ccc")
+	)
+	(wire
+		(pts
+			(xy 259.08 113.03) (xy 261.62 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77be96d5-8952-4679-bfc6-8a3b95909c58")
 	)
 	(wire
 		(pts
@@ -6321,7 +6321,7 @@
 		)
 		(uuid "1146f105-7202-46b1-a5e5-c709df2aca72")
 	)
-	(label "AUX_RAW"
+	(label "PEND_B_RAW"
 		(at 254 55.88 0)
 		(effects
 			(font
@@ -6421,7 +6421,7 @@
 		)
 		(uuid "4e946da4-f3d3-4482-807a-2c0ae51b6448")
 	)
-	(label "PEND_AN_RAW"
+	(label "AUX_RAW"
 		(at 254 48.26 0)
 		(effects
 			(font
@@ -6491,7 +6491,7 @@
 		)
 		(uuid "94683c66-181a-4c0a-a00c-a4999101285b")
 	)
-	(label "PEND_A_RAW"
+	(label "PEND_AN_RAW"
 		(at 215.9 50.8 0)
 		(effects
 			(font
@@ -6511,17 +6511,7 @@
 		)
 		(uuid "a59928d9-acae-45fc-95af-9b24dfb24085")
 	)
-	(label "IR_SIDE_RAW"
-		(at 218.44 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "aa3a9ac9-4dd0-4e4f-964f-e0ffba22b381")
-	)
-	(label "PEND_B_RAW"
+	(label "PEND_A_RAW"
 		(at 215.9 55.88 0)
 		(effects
 			(font
@@ -6641,6 +6631,16 @@
 		)
 		(uuid "dce7a961-86cb-433c-ab13-87c865c25d66")
 	)
+	(label "IR_SIDE_RAW"
+		(at 261.62 113.03 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e3023b07-c2e3-4a6b-9579-b9d96847f51e")
+	)
 	(label "PEND_B_RAW"
 		(at 252.73 179.07 0)
 		(effects
@@ -6681,7 +6681,7 @@
 		)
 		(uuid "f16965ad-54ac-47b5-9cc7-f76332ee6af3")
 	)
-	(global_label "SENS_ON"
+	(global_label "SENS_ON_AUX"
 		(shape input)
 		(at 180.34 259.08 180)
 		(fields_autoplaced yes)

@@ -3475,7 +3475,7 @@
 	)
 	(rectangle
 		(start 66.04 170.18)
-		(end 124.46 191.77)
+		(end 129.54 195.58)
 		(stroke
 			(width 0.1524)
 			(type dash)
@@ -3563,9 +3563,9 @@
 		)
 		(uuid "8339d14b-2bf5-4ce0-a4c9-ffcdd4ea92d8")
 	)
-	(text "SENS_ON enciende 5V_IR y 5V_AUX (hoja Input Output)"
+	(text "SENS_ON enciende 5V_IR y SENS_ON_AUX enciende 5V_AUX\n(hoja Input Output)"
 		(exclude_from_sim no)
-		(at 67.31 189.23 0)
+		(at 67.31 194.945 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4259,6 +4259,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 187.96) (xy 90.17 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d817a78-faa4-4cd8-b0b4-b31113b3cc3b")
+	)
+	(wire
+		(pts
 			(xy 105.41 66.04) (xy 114.3 66.04)
 		)
 		(stroke
@@ -4739,6 +4749,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 187.96) (xy 107.95 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e84fc0-cedb-4a62-afef-525fdbdead6a")
+	)
+	(wire
+		(pts
 			(xy 49.53 78.74) (xy 49.53 83.82)
 		)
 		(stroke
@@ -5007,6 +5027,16 @@
 		)
 		(uuid "533b8f93-66a2-4bb8-a1c4-9437c76422f3")
 	)
+	(label "EN"
+		(at 80.01 187.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "54de9276-5a1d-4b52-b138-6c0d09f9e9d0")
+	)
 	(label "MOTOR_nEN"
 		(at 148.59 81.28 0)
 		(effects
@@ -5140,6 +5170,30 @@
 		(uuid "018f0e87-b850-4b01-acc6-95800542d496")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 107.95 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "SENS_ON_AUX"
+		(shape output)
+		(at 107.95 187.96 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "37341409-612b-469c-ba1b-66cf1507cd0a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.95 187.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8963,6 +9017,129 @@
 			(project "mecotron_pucp"
 				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/c1938331-fe1e-4138-87de-622d21451bde"
 					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 93.98 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "8999645a-ecc0-430f-8521-b56360e49f68")
+		(property "Reference" "R56"
+			(at 93.98 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 93.98 190.5 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "UNI-ROYAL"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "0603WAF1002T5E"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "LCSC"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier Part Number" "C25804"
+			(at 93.98 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a4746b1b-7b8d-4a54-923a-7be19f9db126")
+		)
+		(pin "2"
+			(uuid "0746f88f-98f4-44dd-a183-3c8363bb22e1")
+		)
+		(instances
+			(project "mecotron_pucp"
+				(path "/d08ae19a-2697-427c-8288-951c15c5e6e6/c1938331-fe1e-4138-87de-622d21451bde"
+					(reference "R56")
 					(unit 1)
 				)
 			)
