@@ -156,7 +156,7 @@
         "min_track_width": 0.25,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.55,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -711,7 +711,7 @@
       "step": "",
       "vrml": ""
     },
-    "page_layout_descr_file": ""
+    "page_layout_descr_file": "PUCP_PCB.kicad_wks"
   },
   "schematic": {
     "annotate_start_num": 0,
@@ -992,7 +992,11 @@
       "Input Output"
     ]
   ],
-  "text_variables": {},
+  "text_variables": {
+    "B2P_PAGE": "1",
+    "B2P_TEMPLATENAME": "Tarjeta de control",
+    "B2P_TOTAL": "1"
+  },
   "tuning_profiles": {
     "meta": {
       "version": 0

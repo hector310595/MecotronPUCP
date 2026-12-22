@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Mecotron PUCP")
-		(date "2026-12-08")
+		(date "2026-12-21")
 		(rev "A")
 		(company "Enova")
+		(comment 1 "Primera fabricación")
 	)
 	(lib_symbols
 		(symbol "Amplifier_Current:INA240A1PW"
@@ -2222,7 +2223,7 @@
 	)
 	(text "RIEL CONMUTADO DEL INA240"
 		(exclude_from_sim no)
-		(at 212.09 106.68 0)
+		(at 212.09 107.696 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2235,7 +2236,7 @@
 	)
 	(text "MOTOR Y ENCODER (JGA25-370)"
 		(exclude_from_sim no)
-		(at 212.09 74.93 0)
+		(at 212.09 75.946 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2260,7 +2261,7 @@
 	)
 	(text "PUENTE H DRV8874 Y MEDICIÓN DE CORRIENTE (INA240)"
 		(exclude_from_sim no)
-		(at 40.64 52.07 0)
+		(at 40.64 53.086 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -4167,7 +4168,7 @@
 			)
 		)
 		(property "Value" "Conn_01x06"
-			(at 252.73 88.8999 0)
+			(at 243.84 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5640,7 +5641,7 @@
 		(dnp no)
 		(uuid "b7ccbc13-09ab-4d38-85c4-7824f6430859")
 		(property "Reference" "U4"
-			(at 152.146 104.648 0)
+			(at 160.02 114.935 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5650,7 +5651,7 @@
 			)
 		)
 		(property "Value" "INA240A1PW"
-			(at 138.684 111.506 0)
+			(at 160.02 117.475 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6215,6 +6216,28 @@
 			)
 		)
 		(property "Supplier" "LCSC"
+			(at 111.76 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 111.76 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TCC0603X7R223M500CT"
 			(at 111.76 73.66 0)
 			(hide yes)
 			(show_name no)
