@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Mecotron PUCP")
-		(date "2026-12-08")
+		(date "2026-12-21")
 		(rev "A")
 		(company "Enova")
+		(comment 1 "Primera fabricación")
 	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack_Switch"
@@ -2589,7 +2590,7 @@
 	)
 	(text "ENTRADA 12 V: FUSIBLE, POLARIDAD INVERSA, TVS Y BUS VMOT"
 		(exclude_from_sim no)
-		(at 63.5 44.45 0)
+		(at 63.5 45.466 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2602,7 +2603,7 @@
 	)
 	(text "LED DE ENCENDIDO (VMOT)"
 		(exclude_from_sim no)
-		(at 152.4 107.95 0)
+		(at 152.4 108.966 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -2615,7 +2616,7 @@
 	)
 	(text "ENTRADA ALTERNATIVA POR BORNERA (DNP)"
 		(exclude_from_sim no)
-		(at 63.5 107.95 0)
+		(at 63.5 108.966 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3529,6 +3530,17 @@
 			)
 		)
 		(property "Supplier" "LCSC"
+			(at 124.46 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "R+O"
 			(at 124.46 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -5307,6 +5319,18 @@
 				)
 			)
 		)
+		(property "Manufacturer" "RUILON"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
 		(property "Supplier Part Number" "C10211"
 			(at 142.24 80.01 0)
 			(hide yes)
@@ -5399,7 +5423,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "KANGNEX"
 			(at 101.6 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -5611,7 +5635,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" ""
+		(property "Manufacturer" "XKB Connection"
 			(at 77.47 60.96 0)
 			(hide yes)
 			(show_name no)

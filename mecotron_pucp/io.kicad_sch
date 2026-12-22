@@ -6,9 +6,10 @@
 	(paper "A3")
 	(title_block
 		(title "Mecotron PUCP")
-		(date "2026-12-08")
+		(date "2026-12-21")
 		(rev "A")
 		(company "Enova")
+		(comment 1 "Primera fabricación")
 	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x03"
@@ -3638,7 +3639,7 @@
 	)
 	(text "ALIMENTACIÓN CONMUTADA DE SENSORES IR (5V_IR)"
 		(exclude_from_sim no)
-		(at 16.51 243.84 0)
+		(at 16.51 244.856 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3651,7 +3652,7 @@
 	)
 	(text "PULL-UPS DE ENCODER"
 		(exclude_from_sim no)
-		(at 16.51 152.4 0)
+		(at 16.51 153.416 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3664,7 +3665,7 @@
 	)
 	(text "PÉNDULO: ENCODER, POTENCIÓMETRO Y REFERENCIA 2,5 V"
 		(exclude_from_sim no)
-		(at 151.13 146.05 0)
+		(at 151.13 147.066 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3689,7 +3690,7 @@
 	)
 	(text "PROTECCIÓN ESD DE CONECTORES"
 		(exclude_from_sim no)
-		(at 151.13 24.13 0)
+		(at 151.13 25.146 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3702,7 +3703,7 @@
 	)
 	(text "ENCODERS: FILTRO RC Y SCHMITT (74LVC14)"
 		(exclude_from_sim no)
-		(at 16.51 24.13 0)
+		(at 16.51 25.146 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3715,7 +3716,7 @@
 	)
 	(text "ALIMENTACIÓN CONMUTADA AUX Y REFERENCIA (5V_AUX)"
 		(exclude_from_sim no)
-		(at 151.13 243.84 0)
+		(at 151.13 244.856 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3728,7 +3729,7 @@
 	)
 	(text "SENSORES IR (FRONTAL Y LATERAL)"
 		(exclude_from_sim no)
-		(at 287.02 24.13 0)
+		(at 287.02 25.146 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3741,7 +3742,7 @@
 	)
 	(text "IMU LSM6DS3 (SOLO SWIVEL)"
 		(exclude_from_sim no)
-		(at 287.02 168.91 0)
+		(at 287.02 169.926 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3776,7 +3777,7 @@
 	)
 	(text "DESACOPLE 3V3"
 		(exclude_from_sim no)
-		(at 151.13 203.2 0)
+		(at 151.13 204.216 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3789,7 +3790,7 @@
 	)
 	(text "ENTRADA ANALÓGICA AUX"
 		(exclude_from_sim no)
-		(at 287.02 125.73 0)
+		(at 287.02 126.746 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -3802,7 +3803,7 @@
 	)
 	(text "I2C Y QWIIC"
 		(exclude_from_sim no)
-		(at 16.51 195.58 0)
+		(at 16.51 196.596 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -7262,6 +7263,28 @@
 				)
 			)
 		)
+		(property "Manufacturer" "CCTC"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TCC0603X7R223M500CT"
+			(at 68.58 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Supplier Part Number" "C696861"
 			(at 68.58 265.43 0)
 			(hide yes)
@@ -9085,7 +9108,7 @@
 		(dnp no)
 		(uuid "37da8dee-88a8-49d7-ab7e-8fca95a1b355")
 		(property "Reference" "C57"
-			(at 162.56 259.08 0)
+			(at 154.94 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9095,7 +9118,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 162.56 261.62 0)
+			(at 154.94 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9586,7 +9609,7 @@
 		(dnp no)
 		(uuid "3d16eb0d-4717-43b5-b4e3-b7a8f7165354")
 		(property "Reference" "C60"
-			(at 55.88 261.62 0)
+			(at 58.42 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9596,7 +9619,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 55.88 264.16 0)
+			(at 58.42 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14000,7 +14023,7 @@
 		(dnp no)
 		(uuid "9d4a249d-28dd-4b9c-9824-4ffe4acc6b35")
 		(property "Reference" "C61"
-			(at 190.5 261.62 0)
+			(at 193.04 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14010,7 +14033,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 190.5 264.16 0)
+			(at 193.04 264.16 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17119,7 +17142,7 @@
 		(dnp no)
 		(uuid "e00eb107-2c40-4cf3-93d7-f396b0a06ccb")
 		(property "Reference" "C56"
-			(at 27.94 259.08 0)
+			(at 20.32 259.08 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17129,7 +17152,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 27.94 261.62 0)
+			(at 20.32 261.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18647,6 +18670,28 @@
 			)
 		)
 		(property "Supplier" "LCSC"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "CCTC"
+			(at 203.2 265.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Part Number" "TCC0603X7R223M500CT"
 			(at 203.2 265.43 0)
 			(hide yes)
 			(show_name no)

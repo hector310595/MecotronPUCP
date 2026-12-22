@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Mecotron PUCP")
-		(date "2026-12-08")
+		(date "2026-12-21")
 		(rev "A")
 		(company "Enova")
+		(comment 1 "Primera fabricación")
 	)
 	(lib_symbols
 		(symbol "Mechanical:MountingHole"

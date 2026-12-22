@@ -6,9 +6,10 @@
 	(paper "A4")
 	(title_block
 		(title "Mecotron PUCP")
-		(date "2026-12-08")
+		(date "2026-12-21")
 		(rev "A")
 		(company "Enova")
+		(comment 1 "Primera fabricación")
 	)
 	(lib_symbols
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
@@ -1727,7 +1728,7 @@
 	)
 	(text "USB-C: RESISTENCIAS CC, ESD Y RESISTENCIAS SERIE EN D+ / D-"
 		(exclude_from_sim no)
-		(at 87.63 58.42 0)
+		(at 87.63 59.436 0)
 		(effects
 			(font
 				(size 1.524 1.524)
