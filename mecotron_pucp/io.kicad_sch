@@ -4253,7 +4253,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 72.39) (xy 38.1 72.39)
+			(xy 22.86 72.39) (xy 38.1 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4313,7 +4313,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 90.17) (xy 40.64 90.17)
+			(xy 22.86 90.17) (xy 40.64 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4533,7 +4533,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 128.27) (xy 35.56 128.27)
+			(xy 34.29 128.27) (xy 35.56 128.27)
 		)
 		(stroke
 			(width 0)
@@ -4883,7 +4883,7 @@
 	)
 	(wire
 		(pts
-			(xy 22.86 111.76) (xy 36.83 111.76)
+			(xy 34.29 111.76) (xy 36.83 111.76)
 		)
 		(stroke
 			(width 0)
@@ -6341,7 +6341,7 @@
 		)
 		(uuid "135329de-0c0d-4461-906a-7bfa65ff9e71")
 	)
-	(label "ENCB_A_RAW"
+	(label "ENCB_B_RAW"
 		(at 194.31 52.07 0)
 		(effects
 			(font
@@ -6361,7 +6361,7 @@
 		)
 		(uuid "1a12cd95-28c7-48df-90c4-41a81d988bb5")
 	)
-	(label "ENCB_B_RAW"
+	(label "ENCB_A_RAW"
 		(at 194.31 57.15 0)
 		(effects
 			(font
@@ -6552,7 +6552,7 @@
 		(uuid "c41f817f-7cbc-4f0e-ad12-bcfe09b5fc36")
 	)
 	(label "PEND_B_RAW"
-		(at 22.86 128.27 0)
+		(at 22.86 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6672,7 +6672,7 @@
 		(uuid "eb19093e-6272-4604-bcf7-b084fb368f70")
 	)
 	(label "PEND_A_RAW"
-		(at 22.86 111.76 0)
+		(at 22.86 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6731,7 +6731,7 @@
 	)
 	(hierarchical_label "ENCB_B_RAW"
 		(shape input)
-		(at 34.29 90.17 180)
+		(at 34.29 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6762,7 +6762,7 @@
 		)
 		(uuid "3e54224f-411f-4da3-9142-baca5cf751de")
 	)
-	(hierarchical_label "ENCB_A"
+	(hierarchical_label "PEND_ENC_B"
 		(shape output)
 		(at 120.65 72.39 0)
 		(effects
@@ -6773,7 +6773,7 @@
 		)
 		(uuid "409e0149-1aa6-4835-8154-a493b969e05a")
 	)
-	(hierarchical_label "ENCB_B"
+	(hierarchical_label "PEND_ENC_A"
 		(shape output)
 		(at 120.65 74.93 0)
 		(effects
@@ -6795,7 +6795,7 @@
 		)
 		(uuid "630c5ee5-defc-43be-8f33-cd3e57dc0939")
 	)
-	(hierarchical_label "PEND_ENC_A"
+	(hierarchical_label "ENCB_B"
 		(shape output)
 		(at 118.11 78.74 0)
 		(effects
@@ -6817,7 +6817,7 @@
 		)
 		(uuid "6ed370ad-e52b-4bc0-a8e7-1e47791d0e7e")
 	)
-	(hierarchical_label "PEND_ENC_B"
+	(hierarchical_label "ENCB_A"
 		(shape output)
 		(at 118.11 81.28 0)
 		(effects
@@ -6841,7 +6841,7 @@
 	)
 	(hierarchical_label "ENCB_A_RAW"
 		(shape input)
-		(at 34.29 72.39 180)
+		(at 34.29 128.27 180)
 		(effects
 			(font
 				(size 1.27 1.27)
