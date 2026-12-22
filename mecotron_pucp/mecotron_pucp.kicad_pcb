@@ -13253,7 +13253,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "R+O"
+		(property "Manufacturer" "hongjiacheng"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -32938,7 +32938,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "TVS diode, 16 V, unidirectional"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
