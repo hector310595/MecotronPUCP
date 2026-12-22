@@ -22,3 +22,9 @@
 (rule "IMU LGA pad pitch"
 	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('U13') && B.memberOfFootprint('U13')")
 	(constraint clearance (min 0.14mm)))
+
+# Ground pins 9 and 15 of the DRV8874 sit next to the grounded thermal pad: solid copper,
+# no thermal relief (2026-12-21). They are reflow-soldered, so heat spreading is not a problem.
+(rule "DRV8874 ground pins solid"
+	(condition "A.Type == 'Pad' && (A.memberOfFootprint('U3') || A.memberOfFootprint('U5')) && (A.Pad_Number == '9' || A.Pad_Number == '15')")
+	(constraint zone_connection solid))
